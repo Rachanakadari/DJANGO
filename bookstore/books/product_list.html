@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Headwer Books</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .book-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .book-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      width: 260px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .book-card:hover {
+      transform: scale(1.03);
+    }
+
+    .book-image img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+    }
+
+    .book-content {
+      padding: 15px;
+    }
+
+    .book-title {
+      font-size: 18px;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 8px;
+    }
+
+    .book-description {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+      height: 50px;
+      overflow: hidden;
+    }
+
+    .book-author {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .book-price {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .view-button {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .view-button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to the Bookstore</h1>
+
+  <div class="book-list">
+
+    <!-- Book 1 -->
+    <div class="book-card">
+      <div class="book-image">
+        <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL._AC_UF1000,1000_QL80_.jpg" alt="The Alchemist">
+      </div>
+      <div class="book-content">
+        <div class="book-title">The Alchemist</div>
+        <div class="book-description">An inspiring tale of self-discovery and following one’s dreams.</div>
+        <div class="book-author">Author: Paulo Coelho</div>
+        <div class="book-price">₹399</div>
+        <a href="#" class="view-button">View Book</a>
+      </div>
+    </div>
+
+    <!-- Book 2 -->
+    <div class="book-card">
+      <div class="book-image">
+        <img src="https://m.media-amazon.com/images/I/91bYsX41DVL._AC_UF1000,1000_QL80_.jpg" alt="Atomic Habits">
+      </div>
+      <div class="book-content">
+        <div class="book-title">Atomic Habits</div>
+        <div class="book-description">Build good habits, break bad ones, and master the tiny behaviors.</div>
+        <div class="book-author">Author: James Clear</div>
+        <div class="book-price">₹499</div>
+        <a href="#" class="view-button">View Book</a>
+      </div>
+    </div>
+
+    <!-- Book 3 -->
+    <div class="book-card">
+      <div class="book-image">
+        <img src="https://m.media-amazon.com/images/I/71UwSHSZRnS._AC_UF1000,1000_QL80_.jpg" alt="The Power of Now">
+      </div>
+      <div class="book-content">
+        <div class="book-title">The Power of Now</div>
+        <div class="book-description">A guide to spiritual enlightenment and living in the present moment.</div>
+        <div class="book-author">Author: Eckhart Tolle</div>
+        <div class="book-price">₹429</div>
+        <a href="#" class="view-button">View Book</a>
+      </div>
+    </div>
+
+    <!-- Book 4 -->
+    <div class="book-card">
+      <div class="book-image">
+        <img src="https://m.media-amazon.com/images/I/71g2ednj0JL._AC_UF1000,1000_QL80_.jpg" alt="Think Like a Monk">
+      </div>
+      <div class="book-content">
+        <div class="book-title">Think Like a Monk</div>
+        <div class="book-description">Train your mind for peace and purpose every day with monk wisdom.</div>
+        <div class="book-author">Author: Jay Shetty</div>
+        <div class="book-price">₹350</div>
+        <a href="#" class="view-button">View Book</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
